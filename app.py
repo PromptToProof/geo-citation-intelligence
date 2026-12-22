@@ -12,7 +12,12 @@ from scanner import load_results, run_scan
 from prompt_manager import validate_prompts
 
 st.set_page_config(page_title="GEO Citation Intelligence", page_icon="◎", layout="wide")
-cfg=load_config(); st.title("GEO Citation Intelligence")
+try:
+    deployed_api_key=st.secrets.get("OPENAI_API_KEY", "")
+except Exception:
+    # Streamlit raises when no local secrets file or hosted secrets are configured.
+    deployed_api_key=""
+cfg=load_config(api_key=deployed_api_key); st.title("GEO Citation Intelligence")
 st.caption("AI search visibility research for Ritual · United States · Independent portfolio project")
 st.info("Marketing intelligence only. Supplement claims and recommendations require human review; this is not medical advice.")
 @st.cache_data
