@@ -137,8 +137,14 @@ with tabs[6]:
     st.dataframe(pd.DataFrame([{k:o[k] for k in ["title","observed_finding","prompt_ids","recommended_action","priority","confidence","priority_reason","confidence_reason"]} for o in generate_opportunities(filtered,cfg.get("source_mappings",{}))]),width="stretch",hide_index=True)
 with tabs[7]:
     st.subheader("Export and reporting")
+    out=ROOT/"reports"/("demo" if st.session_state.demo else "live")
+    htmlp=out/"report.html"
     if st.button("Generate report files"):
         out=ROOT/"reports"/("demo" if st.session_state.demo else "live"); out.mkdir(parents=True,exist_ok=True)
         csvp=export_csv(filtered,out/"scan_results.csv"); htmlp=export_html(filtered,cfg,out/"report.html")
         st.success(f"Created {csvp} and {htmlp}")
     st.download_button("Download results CSV",data=pd.DataFrame(filtered).to_csv(index=False),file_name="geo_results.csv",mime="text/csv")
+    if htmlp.exists():
+        st.download_button("Download HTML report",data=htmlp.read_bytes(),file_name="geo_citation_report.html",mime="text/html")
+    else:
+        st.caption("Click Generate report files to prepare the HTML report download.")
