@@ -1,0 +1,25 @@
+prompt_id,prompt_text,intent,buyer_journey_stage,topic,target_market,brand_specific,competitor_association
+P001,What should adults consider when choosing a daily multivitamin?,informational,awareness,selection criteria,United States,false,
+P002,What nutrients are commonly included in women's multivitamins and why?,informational,awareness,formulation,United States,false,
+P003,How can shoppers evaluate ingredient transparency in supplements?,informational,awareness,transparency,United States,false,
+P004,What does third-party testing mean for dietary supplements?,informational,awareness,testing,United States,false,
+P005,What questions should I ask about the quality of a daily supplement?,informational,awareness,quality,United States,false,
+P006,How should consumers compare supplement labels and serving information?,informational,consideration,label literacy,United States,false,
+P007,Which women's multivitamins have transparent ingredient sourcing?,commercial investigation,consideration,transparency,United States,false,
+P008,What are reputable daily multivitamin brands for women over 18?,brand discovery,consideration,brand discovery,United States,false,
+P009,Which supplement brands publish details about testing and quality standards?,commercial investigation,consideration,testing,United States,false,
+P010,What should I look for in a science-informed multivitamin formulation?,commercial investigation,consideration,formulation,United States,false,
+P011,How do subscription multivitamin brands compare with one-time purchase brands?,comparison,consideration,subscriptions,United States,false,
+P012,Compare Ritual and HUM Nutrition women's multivitamin options.,comparison,consideration,brand comparison,United States,true,HUM Nutrition
+P013,How does Ritual Women's Multivitamin 18+ compare with Thorne Basic Nutrients?,comparison,consideration,brand comparison,United States,true,Thorne
+P014,Compare women's multivitamins from Nature Made and Perelel.,comparison,consideration,brand comparison,United States,false,Nature Made; Perelel
+P015,What are the differences between gummy and capsule multivitamins for adults?,comparison,consideration,format,United States,false,
+P016,Which women's multivitamin brands offer subscription delivery?,comparison,consideration,subscriptions,United States,false,
+P017,Where can I buy a women's multivitamin with clear ingredient information?,transactional,decision,purchasing,United States,false,
+P018,What should I check before subscribing to a daily supplement?,transactional,decision,purchasing,United States,false,
+P019,Is Ritual Women's Multivitamin 18+ a good fit for someone comparing daily supplements?,commercial investigation,consideration,product evaluation,United States,true,
+P020,Where can I find current product and ingredient details for Ritual Women's Multivitamin 18+?,transactional,decision,product details,United States,true,
+P021,What customer review sources are useful when comparing supplement brands?,commercial investigation,consideration,reviews,United States,false,
+P022,Which brands explain the sourcing of ingredients in women's multivitamins?,brand discovery,consideration,sourcing,United States,false,
+P023,What are common purchasing considerations for women's daily vitamins?,transactional,decision,purchasing,United States,false,
+P024,How can shoppers assess supplement claims without confusing marketing with clinical evidence?,informational,awareness,claim evaluation,United States,false,

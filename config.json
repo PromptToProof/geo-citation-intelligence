@@ -1,0 +1,16 @@
+{
+  "brand": {"name":"Ritual", "aliases":["Ritual Vitamins"], "domains":["ritual.com"]},
+  "competitors": [
+    {"name":"HUM Nutrition", "aliases":["HUM"], "domains":["humnutrition.com"]},
+    {"name":"Thorne", "aliases":["Thorne Research"], "domains":["thorne.com"]},
+    {"name":"Nature Made", "aliases":["NatureMade"], "domains":["naturemade.com"]},
+    {"name":"Perelel", "aliases":["Perelel Health"], "domains":["perelelhealth.com","perelel.co"]}
+  ],
+  "model":"gpt-4.1-mini",
+  "market":"United States",
+  "language":"English",
+  "source_mappings": {
+    "ritual.com":"brand_owned", "humnutrition.com":"competitor", "thorne.com":"competitor", "naturemade.com":"competitor", "perelelhealth.com":"competitor", "perelel.co":"competitor",
+    "nih.gov":"industry_publication", "ods.od.nih.gov":"industry_publication", "reddit.com":"forum_community", "amazon.com":"review_platform", "trustpilot.com":"review_platform"
+  }
+}

@@ -1,0 +1,8 @@
+[project]
+name = "geo-citation-intelligence"
+version = "0.1.0"
+description = "Evidence-traceable AI search visibility and citation opportunity research"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
