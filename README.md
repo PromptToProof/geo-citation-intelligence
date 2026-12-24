@@ -60,6 +60,6 @@ MIT is the project's chosen open-source license. See [LICENSE](LICENSE).
 
 ## Future development
 
-Possible next steps include repeat-run variance analysis, richer configurable intent/topic views, validation workflows for domain mappings, and a reviewed content inventory connector for Ritual's public pages.
+Possible next steps include repeat-run variance analysis, more thorough analysis, richer configurable intent/topic views, validation workflows for domain mappings, and a reviewed content inventory connector for Ritual's public pages.
 
 Project development conventions are in [docs/development_rules.md](docs/development_rules.md). The workspace's pre-existing root `AGENTS.md` is read-only project context and was preserved.
